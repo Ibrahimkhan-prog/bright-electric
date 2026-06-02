@@ -1,0 +1,14 @@
+Options -Indexes
+RewriteEngine On
+
+# Route old paths to new equivalents
+RewriteRule ^electrical/?$ /pages/services.php [R=301,L]
+RewriteRule ^hvac/?$ /pages/services.php [R=301,L]
+RewriteRule ^generator/?$ /index.php [R=301,L]
+RewriteRule ^protection/?$ /pages/contact.php [R=301,L]
+RewriteRule ^grants/?$ /pages/contact.php [R=301,L]
+
+# Pretty URLs
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^([a-zA-Z0-9_-]+)/?$ /pages/$1.php [L]

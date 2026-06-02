@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 60" width="260" height="60" role="img" aria-label="Bright-Electric logo">
+  <defs>
+    <linearGradient id="boltGradW" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#4da6f0;stop-opacity:1"/>
+      <stop offset="100%" style="stop-color:#1d6dd4;stop-opacity:1"/>
+    </linearGradient>
+  </defs>
+  <polygon points="30,4 52,16 52,44 30,56 8,44 8,16" fill="url(#boltGradW)"/>
+  <polygon points="30,9 47,19 47,41 30,51 13,41 13,19" fill="none" stroke="rgba(255,255,255,0.3)" stroke-width="1"/>
+  <path d="M33 13 L24 31 L30 31 L27 47 L38 27 L32 27 Z" fill="#ffffff"/>
+ <text x="64" y="34" font-family="'Inter','Helvetica Neue',Arial,sans-serif" font-size="22" font-weight="800" letter-spacing="-0.5" fill="#ffffff">Bright-</text>
+  <text x="143" y="34" font-family="'Inter','Helvetica Neue',Arial,sans-serif" font-size="22" font-weight="800" letter-spacing="-0.5" fill="#7ec8f5">Electric</text>
+  <text x="64" y="48" font-family="'Inter','Helvetica Neue',Arial,sans-serif" font-size="9" font-weight="600" letter-spacing="1.8" fill="rgba(255,255,255,0.5)">HOME SERVICES</text>
+</svg>
