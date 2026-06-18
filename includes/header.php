@@ -20,6 +20,58 @@ $root = (strpos($currentPath, '/pages/') === 0) ? '../' : '';
 </head>
 <body>
 
+<!-- Skeleton loader -->
+<div class="skeleton-overlay" id="skeletonOverlay">
+
+  <!-- header skeleton -->
+  <div class="sk-header">
+    <div class="sk sk-logo"></div>
+    <div class="sk-nav">
+      <span class="sk"></span>
+      <span class="sk"></span>
+      <span class="sk"></span>
+      <span class="sk"></span>
+    </div>
+    <div class="sk sk-btn"></div>
+  </div>
+
+  <!-- hero skeleton -->
+  <div class="sk-hero">
+    <div class="sk-hero-text">
+      <div class="sk sk-line-lg"></div>
+      <div class="sk sk-line-md"></div>
+      <div class="sk sk-line-sm"></div>
+      <div class="sk sk-line-sm2"></div>
+      <div class="sk sk-line-sm3"></div>
+      <div class="sk sk-cta"></div>
+    </div>
+    <div class="sk sk-hero-img"></div>
+  </div>
+
+  <!-- trust bar skeleton -->
+  <div class="sk-trust">
+    <?php for($i=0;$i<5;$i++): ?>
+    <div class="sk-trust-item">
+      <div class="sk-icon"></div>
+      <div class="sk sk-t1"></div>
+      <div class="sk sk-t2"></div>
+      <div class="sk sk-t3"></div>
+    </div>
+    <?php endfor; ?>
+  </div>
+
+  <!-- content section skeleton -->
+  <div class="sk-section">
+    <div class="sk sk-section-title"></div>
+    <div class="sk-cards">
+      <div class="sk sk-card"></div>
+      <div class="sk sk-card"></div>
+      <div class="sk sk-card"></div>
+    </div>
+  </div>
+
+</div>
+
 <!-- NO top bar, NO emergency strip — per brief -->
 
 <!-- ═══════════════════════════════════ HEADER ═══════════════════════════════════ -->

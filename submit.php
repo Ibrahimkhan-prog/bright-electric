@@ -13,7 +13,6 @@ if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
 
 require_once __DIR__ . '/includes/db.php';
 
-// Accept both JSON body and form-encoded
 $raw  = file_get_contents('php://input');
 $data = json_decode($raw, true);
 if (!$data) $data = $_POST;
@@ -27,12 +26,11 @@ if (is_array($services)) $services = implode(', ', $services);
 $services = trim($services);
 $ip       = $_SERVER['REMOTE_ADDR'] ?? '';
 
-// Validate
 $errors = [];
-if ($name === '')                         $errors['name']    = 'Name is required.';
+if ($name === '')    $errors['name']  = 'Name is required.';
 if ($email === '' || !filter_var($email, FILTER_VALIDATE_EMAIL))
-                                          $errors['email']   = 'A valid email is required.';
-if ($message === '')                      $errors['message'] = 'Message is required.';
+                     $errors['email'] = 'A valid email is required.';
+if ($message === '') $errors['message'] = 'Message is required.';
 
 if ($errors) {
     http_response_code(422);
@@ -54,8 +52,24 @@ $stmt->execute([
     ':ip'       => $ip,
 ]);
 
+$insertId = (int)$db->lastInsertId();
+
+// Send to Google Sheets in background (non-blocking)
+$url = 'https://script.google.com/macros/s/AKfycbyH9b608lZyT2H8gAwHDfzT7HMOYePQbepn-qMMJpan4CMODqtnbMgIPhpkaJT6TJIa/exec';
+$payload = json_encode(['name'=>$name,'email'=>$email,'phone'=>$phone,'services'=>$services,'message'=>$message]);
+@file_get_contents($url, false, stream_context_create([
+    'http' => [
+        'method'  => 'POST',
+        'header'  => 'Content-Type: application/json',
+        'content' => $payload,
+        'timeout' => 3,
+        'ignore_errors' => true,
+    ],
+    'ssl' => ['verify_peer' => false]
+]));
+
 echo json_encode([
     'success' => true,
-    'id'      => (int)$db->lastInsertId(),
+    'id'      => $insertId,
     'message' => 'Thank you! We\'ll get back to you promptly.',
 ]);

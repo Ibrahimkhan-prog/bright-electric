@@ -3,6 +3,16 @@
    Handles: sticky header, mobile nav, popup, cookie,
             contact form AJAX, scroll animations
    ============================================================ */
+
+// Skeleton loader — hide when page fully loaded
+window.addEventListener('load', function () {
+  var skeleton = document.getElementById('skeletonOverlay');
+  if (skeleton) {
+    skeleton.classList.add('hide');
+    setTimeout(function () { skeleton.remove(); }, 450);
+  }
+});
+
 (function () {
   'use strict';
 
@@ -70,7 +80,6 @@
   function openPopup()  { if (popupOverlay) popupOverlay.classList.add('is-open'); }
   function closePopup() { if (popupOverlay) popupOverlay.classList.remove('is-open'); }
 
-  // Show after 900ms on generator page only
   if (popupOverlay) {
     const dismissed = sessionStorage.getItem('brightelectric_popup_dismissed');
     if (!dismissed) setTimeout(openPopup, 900);
@@ -88,7 +97,6 @@
     if (e.target === popupOverlay) { closePopup(); sessionStorage.setItem('brightelectric_popup_dismissed','1'); }
   });
 
-  // "Open Offer" link trigger
   document.querySelectorAll('a[href="#spring-offer-popup"]').forEach(el => {
     el.addEventListener('click', e => { e.preventDefault(); openPopup(); });
   });
@@ -105,9 +113,7 @@
     }
   }
 
-  if (localStorage.getItem('brightelectric_cookie')) {
-    hideCookie();
-  }
+  if (localStorage.getItem('brightelectric_cookie')) hideCookie();
   if (cookieOk) cookieOk.addEventListener('click', () => { localStorage.setItem('brightelectric_cookie', 'ok'); hideCookie(); });
   if (cookieNo) cookieNo.addEventListener('click', () => { localStorage.setItem('brightelectric_cookie', 'no'); hideCookie(); });
 
@@ -118,24 +124,25 @@
       e.preventDefault();
       clearFormErrors();
 
-      const name     = q('#f-name')?.value.trim()    || '';
-      const email    = q('#f-email')?.value.trim()   || '';
-      const phone    = q('#f-phone')?.value.trim()   || '';
-      const message  = q('#f-message')?.value.trim() || '';
+      const name    = q('#f-name')?.value.trim()    || '';
+      const email   = q('#f-email')?.value.trim()   || '';
+      const phone   = q('#f-phone')?.value.trim()   || '';
+      const message = q('#f-message')?.value.trim() || '';
       const services = [...form.querySelectorAll('input[name="services"]:checked')].map(c => c.value);
 
       let ok = true;
-      if (!name)                                { setError('e-name',    'Name is required.');              ok = false; }
-      if (!email || !/^[^@]+@[^@]+\.[^@]+$/.test(email)) { setError('e-email', 'A valid email is required.');  ok = false; }
-      if (!message)                             { setError('e-message', 'Please enter a message.');         ok = false; }
+      if (!name)                                           { setError('e-name',    'Name is required.');                    ok = false; }
+      if (!email || !/^[^@]+@[^@]+\.[^@]+$/.test(email)) { setError('e-email',   'A valid email is required.');           ok = false; }
+      if (phone && !/^[\d\s\+\-\(\)]{7,20}$/.test(phone)){ setError('e-phone',   'Please enter a valid phone number.');   ok = false; }
+      if (!message)                                        { setError('e-message', 'Please enter a message.');              ok = false; }
       if (!ok) return;
 
       const btn     = q('#submitBtn');
       const btnText = q('#submitText');
       const spinner = q('#submitSpinner');
-      btn.disabled           = true;
-      btnText.style.display  = 'none';
-      spinner.style.display  = 'inline';
+      btn.disabled          = true;
+      btnText.style.display = 'none';
+      spinner.style.display = 'inline';
 
       try {
         const res  = await fetch('/submit.php', {
@@ -156,9 +163,9 @@
       } catch (_) {
         showSuccess('Network error. Please call (514) 768-7778.', false);
       } finally {
-        btn.disabled           = false;
-        btnText.style.display  = 'inline';
-        spinner.style.display  = 'none';
+        btn.disabled          = false;
+        btnText.style.display = 'inline';
+        spinner.style.display = 'none';
       }
     });
   }
@@ -184,7 +191,7 @@
     const box = document.getElementById('formSuccess');
     const txt = document.getElementById('formSuccessMsg');
     if (!box || !txt) return;
-    txt.textContent  = msg;
+    txt.textContent   = msg;
     box.style.display = 'flex';
     if (!success) box.style.background = '#fef2f2';
     box.scrollIntoView({ behavior: 'smooth', block: 'center' });

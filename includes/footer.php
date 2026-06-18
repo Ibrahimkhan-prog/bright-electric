@@ -1,14 +1,14 @@
-<!-- ═══════════════════════════════════ CTA BAND ═══════════════════════════════════ -->
+<!-- CTA BAND -->
 <section class="cta-band">
   <div class="cta-band-inner">
     <img src="/assets/images/logo-white.svg"
          alt="Bright-Electric" class="cta-band-logo" width="220" height="52">
-    <p class="cta-band-text">Your trusted Residential Electrical, Heating, Air Conditioning and Ventilation Team in&nbsp;Greater Montreal, Laval, West Island and South Shore</p>
+    <p class="cta-band-text">Greater Montreal's trusted residential electrical team &mdash; spotlights, chandeliers, baseboard heaters, panel upgrades and more. Serving Montreal, Laval, West Island and South Shore.</p>
     <a href="/pages/contact.php" class="btn btn-white">Book Appointment</a>
   </div>
 </section>
 
-<!-- ═══════════════════════════════════ FOOTER ═══════════════════════════════════ -->
+<!-- FOOTER -->
 <footer class="site-footer">
   <div class="footer-inner">
 
@@ -17,7 +17,7 @@
            alt="Bright-Electric" class="footer-logo" width="200" height="48"
            style="filter:none;">
       <p style="font-size:.84rem;line-height:1.7;margin-top:.75rem;max-width:200px;">
-        Greater Montreal's trusted home services team — electrical, HVAC, and generators.
+        Greater Montreal's trusted residential electrical team &mdash; certified, insured, and 24/7.
       </p>
     </div>
 
@@ -31,25 +31,26 @@
 
     <div class="footer-col">
       <h4 class="footer-heading">Service Area</h4>
-      <p>Greater Montreal<br>West Island &nbsp;·&nbsp; Laval<br>South Shore</p>
+      <p>Greater Montreal<br>West Island &nbsp;&middot;&nbsp; Laval<br>South Shore</p>
     </div>
 
     <div class="footer-col">
       <h4 class="footer-heading">Quick Links</h4>
       <ul class="footer-links">
-        <li><a href="/index.php">Home Services</a></li>
+        <li><a href="/index.php">Home</a></li>
+        <li><a href="/pages/services.php">Services</a></li>
         <li><a href="/pages/about.php">About Us</a></li>
         <li><a href="/pages/contact.php">Contact</a></li>
         <li><a href="/pages/faq.php">FAQ</a></li>
-        <li><a href="/pages/blog.php">Blog</a></li>
         <li><a href="/pages/careers.php">Careers</a></li>
       </ul>
     </div>
 
     <div class="footer-col">
       <h4 class="footer-heading">Hours Of Operation</h4>
-      <p>Monday – Friday&thinsp;:<br>7:00 am – 6:00 pm</p>
-      <p style="margin-top:.5rem">Saturday – Sunday&thinsp;:<br>Closed</p>
+      <p>Monday &ndash; Friday&thinsp;:<br>7:00 am &ndash; 6:00 pm</p>
+      <p style="margin-top:.5rem">Saturday &ndash; Sunday&thinsp;:<br>Closed</p>
+      <p style="margin-top:.5rem;font-weight:700;color:#fff;">Emergency 24/7</p>
     </div>
 
   </div><!-- /.footer-inner -->
@@ -70,15 +71,15 @@
   </div>
 </footer>
 
-<!-- ═══════════════════════════════════ STICKY MOBILE BUTTONS ═══════════════════════════════════ -->
+<!-- STICKY MOBILE BUTTONS -->
 <div class="sticky-btns">
   <a href="/pages/contact.php" class="sticky-book">Book Now</a>
   <a href="tel:5147687778" class="sticky-call">Call Now</a>
 </div>
 
-<!-- ═══════════════════════════════════ COOKIE BANNER ═══════════════════════════════════ -->
+<!-- COOKIE BANNER -->
 <div class="cookie-bar" id="cookieBar">
-  <p>We use cookies to improve your browsing experience, analyze site traffic, and help us provide better service. By continuing to use our website, you agree to our use of cookies.</p>
+  <p>We use cookies to improve your browsing experience and help us provide better service. By continuing to use our website, you agree to our use of cookies.</p>
   <div class="cookie-actions">
     <button id="cookieOk" class="btn btn-primary btn-sm">Ok</button>
     <button id="cookieNo" class="btn-ghost btn-sm">No</button>

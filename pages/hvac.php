@@ -1,47 +1,53 @@
 <?php
-$pageTitle = 'HVAC Services';
-$pageDesc  = 'Heating, Air Conditioning, and Ventilation services in Greater Montreal by Bright-Electric.';
+$pageTitle = 'Heating & Cooling';
+$pageDesc  = 'Baseboard heater installation and heating solutions by Bright-Electric Home Services in Greater Montreal.';
 require_once __DIR__ . '/../includes/header.php';
-
-$services = [
-  ['ac',             'Air Conditioning', '❄️', 'Central AC and ductless systems installation, repair, and maintenance.'],
-  ['mini-split',     'Mini Split',       '🌀', 'Energy-efficient ductless mini-split systems for any space.'],
-  ['heat-pump',      'Heat Pump',        '♻️', 'Year-round heating and cooling with heat pump technology.'],
-  ['furnace',        'Furnace',          '🔥', 'High-efficiency furnace installation, repair, and tune-ups.'],
-  ['humidifier',     'Humidifier',       '💧', 'Whole-home humidification for healthier indoor air.'],
-  ['dehumidifier',   'Dehumidifier',     '🌬️', 'Basement and whole-home dehumidifier solutions.'],
-  ['air-filtration', 'Air Filtration',   '🍃', 'Advanced air filtration for cleaner, healthier air.'],
-  ['air-exchanger',  'Air Exchanger',    '🔄', 'Energy recovery ventilators for fresh, balanced air circulation.'],
-];
 ?>
 
 <section class="page-hero">
   <div class="container">
-    <div class="breadcrumb"><a href="/index.php">Home</a> › HVAC</div>
-    <h1 class="hero-title" style="font-size:2.2rem">HVAC Services</h1>
-    <p class="hero-body" style="max-width:600px">Heating, Air Conditioning and Ventilation experts serving Greater Montreal. Certified technicians, upfront pricing, emergency service 24/7.</p>
-    <div class="hero-actions" style="margin-top:1.5rem">
-      <a href="/pages/contact.php" class="btn btn-primary btn-lg">Book Appointment</a>
-      <a href="tel:5147687778" class="btn btn-outline btn-lg" style="border-color:rgba(255,255,255,.5);color:#fff;">(514) 768-7778</a>
-    </div>
+    <div class="breadcrumb"><a href="/index.php">Home</a> &rsaquo; Heating &amp; Cooling</div>
+    <h1 class="hero-title" style="font-size:2.2rem">Heating Solutions</h1>
+    <p class="hero-body" style="max-width:580px">Electric baseboard heaters, thermostat wiring, and heating circuit installations by certified electricians across Greater Montreal.</p>
   </div>
 </section>
 
-<section style="padding:72px 0;background:#fff">
-  <div class="container">
-    <h2 class="section-title">Our <span>HVAC</span> Services</h2>
-    <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1.25rem">
-      <?php foreach ($services as $s): ?>
-      <div id="<?= $s[0] ?>" class="benefit-card" style="flex-direction:column;align-items:flex-start;gap:.85rem">
-        <div class="benefit-icon-wrap" style="font-size:1.3rem;background:var(--blue-light)"><?= $s[2] ?></div>
-        <div>
-          <h4 style="font-size:1rem;font-weight:700;margin-bottom:.35rem"><?= htmlspecialchars($s[1]) ?></h4>
-          <p style="font-size:.87rem;color:var(--gray-600);margin-bottom:.75rem"><?= htmlspecialchars($s[3]) ?></p>
-          <a href="/pages/contact.php" class="btn btn-outline btn-sm">Book Now</a>
-        </div>
-      </div>
-      <?php endforeach ?>
+<section class="service-body">
+  <div class="container service-grid">
+    <div class="service-article">
+
+      <h2>Electric Heating Services</h2>
+      <p>We specialize in the electrical side of home heating &mdash; wiring, circuit installation, and thermostat integration for baseboard heaters and other electric heating systems.</p>
+
+      <h3>Baseboard Heater Installation</h3>
+      <p>New baseboard heater installation including all wiring and dedicated 240V circuit work from your electrical panel to each heater location.</p>
+
+      <h3>Baseboard Replacement</h3>
+      <p>Old or malfunctioning baseboard heaters replaced quickly. We disconnect the old unit, install the new one, and verify operation before we leave.</p>
+
+      <h3>Thermostat Wiring &amp; Upgrades</h3>
+      <p>Line-voltage thermostat installation for individual room control, or upgrade to programmable and smart thermostats for better energy efficiency.</p>
+
+      <h3>240V Circuit Installation</h3>
+      <p>We run new dedicated 240V circuits from your panel to wherever heating is needed &mdash; safely and to Quebec electrical code.</p>
+
+      <h3>Multi-Zone Heating</h3>
+      <p>Design and installation of multi-zone baseboard systems so each room has independent temperature control &mdash; ideal for additions and basement conversions.</p>
+
+      <a href="/pages/contact.php" class="btn btn-primary" style="margin-top:1.5rem">Book a Heating Appointment</a>
     </div>
+    <aside>
+      <div class="service-sidebar-box">
+        <h3>Need heating installed?</h3>
+        <p>Most jobs are completed in a single visit.</p>
+        <a href="/pages/contact.php" class="btn btn-white btn-block" style="margin-bottom:.75rem">Book Appointment</a>
+        <a href="tel:5147687778" class="btn btn-outline btn-block" style="border-color:rgba(255,255,255,.5);color:#fff;">
+          Call (514) 768-7778
+        </a>
+        <hr style="border-color:rgba(255,255,255,.15);margin:1.25rem 0;">
+        <p style="font-size:.83rem;color:rgba(255,255,255,.75);">Emergency Service 24/7 &mdash; Holidays Included</p>
+      </div>
+    </aside>
   </div>
 </section>
 

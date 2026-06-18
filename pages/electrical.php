@@ -1,50 +1,59 @@
 <?php
 $pageTitle = 'Electrical Services';
-$pageDesc  = 'Professional residential electrical services in Greater Montreal by Bright-Electric Home Services.';
+$pageDesc  = 'Complete residential electrical services by Bright-Electric Home Services in Greater Montreal.';
 require_once __DIR__ . '/../includes/header.php';
-
-$services = [
-  ['electrical-heating', 'Electrical Heating',     '🔥', 'Safe, efficient electric heating solutions for every room in your home.'],
-  ['lighting',           'Lighting',               '💡', 'Indoor and outdoor lighting design, installation, and upgrades.'],
-  ['rewiring',           'Rewiring',               '🔌', 'Full and partial home rewiring with minimal disruption.'],
-  ['ev-charger',         'Electric Car Charger',   '🚗', 'Level 2 EV charger installation for all major vehicle brands.'],
-  ['outdoor',            'Outdoor Lighting',       '🌿', 'Landscape and outdoor lighting for safety and curb appeal.'],
-  ['spas',               'Spas & Pools',           '🏊', 'Safe electrical connections for spas, hot tubs, and pools.'],
-  ['automation',         'Home Automation',        '🏠', 'Smart home systems — lighting, security, and more.'],
-  ['panel',              'Panel Upgrades',         '⚡', 'Upgrade your electrical panel for modern power demands.'],
-  ['surge',              'Surge Protection',       '🛡️', 'Whole-home surge protection to safeguard your appliances.'],
-  ['diagnostics',        'Diagnostics & Repairs',  '🔧', 'Expert diagnosis and repair of any electrical issue.'],
-  ['other',              'Other Services',         '➕', 'Ask us about any electrical need not listed above.'],
-];
 ?>
 
 <section class="page-hero">
   <div class="container">
-    <div class="breadcrumb"><a href="/index.php">Home</a> › Electrical</div>
-    <h1 class="hero-title" style="font-size:2.2rem">Electrical Services</h1>
-    <p class="hero-body" style="max-width:600px">Certified electricians serving Greater Montreal, Laval, West Island, and South Shore. Upfront pricing, same-day service, backed by strong warranties.</p>
-    <div class="hero-actions" style="margin-top:1.5rem">
-      <a href="/pages/contact.php" class="btn btn-primary btn-lg">Book Appointment</a>
-      <a href="tel:5147687778" class="btn btn-outline btn-lg" style="border-color:rgba(255,255,255,.5);color:#fff;">(514) 768-7778</a>
-    </div>
+    <div class="breadcrumb"><a href="/index.php">Home</a> &rsaquo; Electrical Services</div>
+    <h1 class="hero-title" style="font-size:2.2rem">Residential Electrical Services</h1>
+    <p class="hero-body" style="max-width:580px">From panel upgrades and EV chargers to rewiring and diagnostics &mdash; our licensed electricians handle every aspect of your home's electrical system.</p>
   </div>
 </section>
 
-<section style="padding:72px 0;background:#fff">
-  <div class="container">
-    <h2 class="section-title">Our <span>Electrical</span> Services</h2>
-    <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1.25rem">
-      <?php foreach ($services as $s): ?>
-      <div id="<?= $s[0] ?>" class="benefit-card" style="flex-direction:column;align-items:flex-start;gap:.85rem">
-        <div class="benefit-icon-wrap" style="font-size:1.3rem;background:var(--blue-light)"><?= $s[2] ?></div>
-        <div>
-          <h4 style="font-size:1rem;font-weight:700;margin-bottom:.35rem"><?= htmlspecialchars($s[1]) ?></h4>
-          <p style="font-size:.87rem;color:var(--gray-600);margin-bottom:.75rem"><?= htmlspecialchars($s[3]) ?></p>
-          <a href="/pages/contact.php" class="btn btn-outline btn-sm">Book Now</a>
-        </div>
-      </div>
-      <?php endforeach ?>
+<section class="service-body">
+  <div class="container service-grid">
+    <div class="service-article">
+
+      <h2>Full-Service Residential Electrical</h2>
+      <p>Our licensed team handles everything from simple repairs to complete electrical overhauls across Greater Montreal, Laval, the West Island and South Shore.</p>
+
+      <h3>Electrical Panel Upgrades</h3>
+      <p>Older 60A and 100A panels can't keep up with modern homes. We upgrade to 200A panels safely and up to code &mdash; no disruption, no surprises. Required for EV chargers, hot tubs, and major renovations.</p>
+
+      <h3>EV Charger Installation</h3>
+      <p>We install Level 2 (240V) EV charging stations for all major vehicle brands. We handle the dedicated circuit, the charger unit, and Hydro-Quebec rebate paperwork.</p>
+
+      <h3>Outlet &amp; Switch Installation</h3>
+      <p>New outlets anywhere in your home, including USB outlets, GFCI outlets for kitchens and bathrooms, and smart switch installation for lighting control.</p>
+
+      <h3>Rewiring &amp; Diagnostics</h3>
+      <p>Knob-and-tube or aluminum wiring? We assess, advise, and rewire safely &mdash; bringing your home up to current Quebec electrical standards and making it insurable.</p>
+
+      <h3>Smoke &amp; CO Detector Wiring</h3>
+      <p>Hardwired, interconnected smoke and carbon monoxide detectors installed throughout your home &mdash; code-compliant and properly tested before we leave.</p>
+
+      <h3>Outdoor &amp; Landscape Lighting</h3>
+      <p>We design and install low-voltage LED landscape lighting, pathway lights, exterior pot lights, and security fixtures to enhance your home's curb appeal and safety.</p>
+
+      <h3>Spa &amp; Pool Wiring</h3>
+      <p>Pools and hot tubs require dedicated circuits and strict safety standards. Our team installs and inspects all aquatic electrical connections to code.</p>
+
+      <a href="/pages/contact.php" class="btn btn-primary" style="margin-top:1.5rem">Get a Free Quote</a>
     </div>
+    <aside>
+      <div class="service-sidebar-box">
+        <h3>Ready to book?</h3>
+        <p>Our team responds within 24 hours &mdash; often same day.</p>
+        <a href="/pages/contact.php" class="btn btn-white btn-block" style="margin-bottom:.75rem">Book Appointment</a>
+        <a href="tel:5147687778" class="btn btn-outline btn-block" style="border-color:rgba(255,255,255,.5);color:#fff;">
+          Call (514) 768-7778
+        </a>
+        <hr style="border-color:rgba(255,255,255,.15);margin:1.25rem 0;">
+        <p style="font-size:.83rem;color:rgba(255,255,255,.75);">Emergency Service 24/7 &mdash; Holidays Included</p>
+      </div>
+    </aside>
   </div>
 </section>
 

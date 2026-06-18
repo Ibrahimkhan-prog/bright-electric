@@ -38,6 +38,7 @@ require_once __DIR__ . '/../includes/header.php';
         <div class="form-row">
           <label for="f-phone">Phone</label>
           <input type="tel" id="f-phone" name="phone" placeholder="(514) 000-0000" autocomplete="tel">
+          <span class="form-error-msg" id="e-phone"></span>
         </div>
         <div class="form-row">
           <label>Service(s) Required</label>
