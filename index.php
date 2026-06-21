@@ -180,12 +180,10 @@ require_once __DIR__ . '/includes/header.php';
       <?php
       $benefits = [
         ['Clean, Precise Installations',    'Every job is done with care &mdash; no exposed wires, no mess left behind. We treat your home with the same respect we\'d give our own.'],
-        ['Licensed &amp; Fully Insured',    'All our electricians hold valid Quebec licences and carry full liability insurance &mdash; you\'re covered from start to finish.'],
         ['Upfront Quotes &mdash; No Surprises', 'We assess your project, give you a detailed written quote, and stick to it. The price you see is the price you pay.'],
         ['Fast Turnaround',                 'Most residential electrical jobs are completed in a single visit. We respect your time and keep disruptions to a minimum.'],
         ['24/7 Emergency Service',          'Electrical emergency at 2am? We answer. Our emergency line is available around the clock, every day of the year including holidays.'],
         ['Increased Home Value',            'Quality electrical upgrades &mdash; from modern pot lights to proper panel work &mdash; add real value and appeal to your home.'],
-        ['Code-Compliant Work',             'Every installation meets or exceeds Quebec electrical code, so you\'re always safe, legal, and ready for inspection.'],
       ];
       foreach ($benefits as $b): ?>
       <div class="benefit-card">
@@ -271,12 +269,6 @@ require_once __DIR__ . '/includes/header.php';
 
       <div class="contact-info-card">
         <h3>Get In Touch</h3>
-        <div class="ci-row">
-          <div class="ci-icon">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-          </div>
-          <div>7864-7862 Elmslie<br>Lasalle, QC H8N 2W6</div>
-        </div>
         <div class="ci-row">
           <div class="ci-icon">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.9 13.5a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.81 3h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 10.91a16 16 0 0 0 6 6l.96-.96a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 18.2z"/></svg>
