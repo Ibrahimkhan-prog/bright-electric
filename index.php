@@ -10,7 +10,7 @@ require_once __DIR__ . '/includes/header.php';
   <div class="container hero-inner">
     <div class="hero-content">
 
-      <div class="hero-kicker">&#9889; Greater Montreal&#39;s Electrical Specialists</div>
+      
 
       <h1 class="hero-title">
         Montreal&#39;s Expert<br>

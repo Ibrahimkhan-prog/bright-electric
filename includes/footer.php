@@ -3,7 +3,7 @@
   <div class="cta-band-inner">
     <img src="/assets/images/logo-white.svg"
          alt="Bright-Electric" class="cta-band-logo" width="220" height="52">
-    <p class="cta-band-text">Greater Montreal's trusted residential electrical team &mdash; spotlights, chandeliers, baseboard heaters, panel upgrades and more. Serving Montreal, Laval, West Island and South Shore.</p>
+    <p class="cta-band-</p>
     <a href="/pages/contact.php" class="btn btn-white">Book Appointment</a>
   </div>
 </section>
